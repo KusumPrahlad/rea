@@ -38,12 +38,12 @@ Set your skills, target titles, locations, remote preference, experience and exc
 1. Push this project to GitHub.
 2. In repository **Settings → Actions → General**, allow GitHub Actions to read and write repository contents.
 3. Add repository secret `JOB_AGENT_CONFIG_YAML` containing your private config YAML.
-4. Open **Actions → Job Search → Run workflow**.
+4. Open **Actions → Job Application Agent → Run workflow**.
 5. Choose a lookback period and minimum match score.
 
-The workflow runs automatically every weekday at 03:30 UTC (09:00 IST). You can change the cron expression in `.github/workflows/job-search.yml`.
+The workflow runs automatically every weekday at 03:30 UTC (09:00 IST). You can change the cron expression in the repository-root `.github/workflows/job-application-agent.yml`.
 
-The workflow commits updated state to `job-application-agent/data/state.json`. The dashboard reads that state from the checked-out repository. For a separately hosted dashboard, deploy the folder as a Streamlit app and configure the repository URL/token in environment variables (see below).
+The workflow at `.github/workflows/job-application-agent.yml` commits updated state to `job-application-agent/data/state.json`. The dashboard reads that state from the checked-out repository. For a separately hosted dashboard, deploy the folder as a Streamlit app and configure the repository URL/token in environment variables (see below).
 
 ## 3. Run the dashboard
 
