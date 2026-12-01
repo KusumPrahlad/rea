@@ -1,0 +1,50 @@
+# Copy to config.yaml. Do not commit personal contact details or your full resume.
+profile:
+  candidate_name: "Your Name"
+  email: ""
+  phone: ""
+  current_location: "Jaipur, India"
+  years_experience: 13
+  target_titles:
+    - "Senior Software Engineer"
+    - "Staff Software Engineer"
+    - "Technical Lead"
+    - "Engineering Manager"
+    - "Assistant Manager"
+    - "Program Manager"
+  locations:
+    - "Jaipur"
+    - "Delhi"
+    - "Noida"
+    - "Gurugram"
+    - "Remote"
+  remote_only: false
+  skills:
+    - Java
+    - Spring Boot
+    - Microservices
+    - Kafka
+    - AWS
+    - PostgreSQL
+    - MySQL
+    - Distributed Systems
+    - System Design
+    - Team Leadership
+  excluded_keywords:
+    - "sales executive"
+    - "business development executive"
+  minimum_match_score: 60
+  salary_expectation: "Negotiable"
+  notice_period: "Immediately available"
+
+# Optional private text. Keep this in GitHub Secret JOB_AGENT_CONFIG_YAML,
+# not in a public repository. The generator uses only facts present here.
+resume_text: |
+  Add your resume text here in your private config.
+  Do not invent metrics, employers, dates or qualifications.
+
+sources:
+  arbeitnow: true
+  remotive: true
+  lookback_days: 14
+  max_jobs_per_source: 100
