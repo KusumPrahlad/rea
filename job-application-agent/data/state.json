@@ -1,8 +1,31 @@
 {
-  "updated_at": null,
-  "run_status": "not_started",
+  "updated_at": "2026-12-03T02:52:03.133959+00:00",
+  "run_status": "completed",
   "jobs": [],
-  "events": [],
+  "events": [
+    {
+      "at": "2026-12-03T02:52:02.686025+00:00",
+      "level": "info",
+      "message": "Job search started"
+    },
+    {
+      "at": "2026-12-03T02:52:02.966576+00:00",
+      "level": "success",
+      "message": "Arbeitnow feed retrieved"
+    },
+    {
+      "at": "2026-12-03T02:52:03.124401+00:00",
+      "level": "success",
+      "message": "Remotive feed retrieved"
+    },
+    {
+      "at": "2026-12-03T02:52:03.133906+00:00",
+      "level": "info",
+      "message": "Search complete. 116 fetched; 0 matching jobs tracked."
+    }
+  ],
   "feedback": [],
-  "errors": []
+  "errors": [],
+  "last_started_at": "2026-12-03T02:52:02.686012+00:00",
+  "last_finished_at": "2026-12-03T02:52:03.133893+00:00"
 }
